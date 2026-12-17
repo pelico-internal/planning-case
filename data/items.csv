@@ -1,0 +1,28 @@
+item,description,type,lead_time_days
+ACT-100,"Linear actuator, small",MAKE,0
+ACT-200,"Linear actuator, medium",MAKE,0
+ACT-300,Rotary actuator,MAKE,0
+MOT-10,Motor assembly,MAKE,0
+GBX-20,Gearbox assembly,MAKE,0
+CTL-30,Controller board assembly,MAKE,0
+HSG-01,"Housing casting, small",BUY,35
+HSG-02,"Housing casting, large",BUY,42
+ROD-01,Piston rod,BUY,21
+SEL-01,Seal kit,BUY,10
+BRG-01,Ball bearing 6204,BUY,14
+BRG-02,Ball bearing 6206,BUY,14
+BLT-M6,Bolt M6x20,BUY,5
+BLT-M8,Bolt M8x30,BUY,5
+STR-01,Stator,BUY,28
+RTR-01,Rotor,BUY,28
+WND-01,Copper winding,BUY,21
+GER-01,Spur gear set,BUY,30
+SHF-01,Output shaft,BUY,25
+PCB-01,Bare PCB,BUY,20
+MCU-01,Microcontroller,BUY,60
+DRV-01,Motor driver IC,BUY,45
+CON-01,"Connector, 8-pin",BUY,12
+CBL-01,Cable harness,BUY,15
+ENC-01,Encoder,BUY,35
+LBL-01,Nameplate label,BUY,3
+GRS-01,Grease cartridge,BUY,7
